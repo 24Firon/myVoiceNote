@@ -1,0 +1,7 @@
+{
+  "name": "myVoiceNote",
+  "description": "A real-time, browser-based speech-to-text app for productivity. It features push-to-talk, streaming transcription, and robust local storage in Obsidian-compatible Markdown files, with a focus on the German language.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
